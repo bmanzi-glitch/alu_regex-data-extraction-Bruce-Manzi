@@ -1,31 +1,39 @@
-Here is some sample data for the assignment.
+ some sample data 
 
 Contact Details:
-Standard Email: mamashengekendra@gmail.com
-Complex Email: mama.kendra@company.co.uk
-Invalid Email: mama@kendra@company
-Another Valid: student.123@alustudent.com
+Standard Email: bruceeddy@gmail.com
+Complex Email: eddymanzi@company.co.uk
+Invalid Email: eddy@manzi@company
+Another Valid: manzi.123@alustudent.com
 
-Phone Numbers:
-Rwanda 1: +250794427122
-Rwanda 2: +250 788 123 456
-Rwanda 3: 0785554433
-Invalid Phone: +250 123 45 (too short)
-International: +1 555 0199
+Support: support@example.com
+ Sales: sales@example.co.uk
+ General inquiries: contact@company.org
 
-Financial Data (confidential):
-Card 1: 1234 5678 9012 3456
-Card 2: 1234-5678-9012-3456
-Card 3: 4567890123456789 (no separators)
-Invalid Card: 1234 567 (too short)
+Visit our websites for more information:
+ https://www.example.com
+ http://blog.example.org/page?id=123
+ https://subdomain.example.net/about
 
-Meeting Information:
-The meeting is at 14:30 today.
-Alternative time: 2:30 PM.
-Another time: 09:15 AM.
-Invalid Time: 25:00.
+Call us for urgent queries at:
+ (123) 456-7890
+ 987-654-3210
+ 555.123.4567
 
-Security Test:
-<script>alert('xss')</script>
-DROP TABLE students;
-#BeHappy #ALUStudent #LearnToGrow
+Some invalid/malicious entries that should be ignored:
+ bmanzu@@gmail.com
+ 12345
+ <script>alert('Hacked!')</script>
+ http//invalid-url
+ (12) 3456-7890
+
+Payment information (DO NOT log full numbers!):
+ Card 1: 1234-5678-9012-3456
+ Card 2: 4321-8765-2109-8765
+ Amounts: $19.99, $1,234.56, $0.99
+
+Meeting times for the week:
+ 14:30
+ 2:30 PM
+ 09:15
+
